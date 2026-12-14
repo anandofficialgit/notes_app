@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.notes_app"
+    namespace = "com.example.notesApp"
     //compileSdk = flutter.compileSdkVersion
     compileSdk = 37
     ndkVersion = flutter.ndkVersion

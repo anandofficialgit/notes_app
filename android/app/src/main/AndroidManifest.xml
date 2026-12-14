@@ -8,7 +8,7 @@
         android:name="android.permission.WRITE_EXTERNAL_STORAGE"
         android:maxSdkVersion="29"/>
     <application
-        android:label="notes_app"
+        android:label="noteApps"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
